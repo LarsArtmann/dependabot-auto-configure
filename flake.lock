@@ -44,16 +44,16 @@
     "go-atomic-write": {
       "flake": false,
       "locked": {
-        "lastModified": 1789630923,
-        "narHash": "sha256-ERKaYXqDABDwK63JIx8Wx0oernSbziJDaiqPo/f68HU=",
+        "lastModified": 1795396165,
+        "narHash": "sha256-6anCtl2rY0OrCb2xr2nRiGY90mIo3HOOEFPSDS00G7U=",
         "owner": "LarsArtmann",
         "repo": "go-atomic-write",
-        "rev": "8172e7bb56307b4bc48bda7a3714849f6e0e5517",
+        "rev": "6f61a703fe9733225345d9fe486a2d07ce2c281a",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "v0.5.2",
+        "ref": "v0.7.0",
         "repo": "go-atomic-write",
         "type": "github"
       }
@@ -118,16 +118,16 @@
     "linter-autoconfigure-sdk": {
       "flake": false,
       "locked": {
-        "lastModified": 1793759146,
-        "narHash": "sha256-ik9NM2ZSTTUMcGCkJaehVjVcTsJzDGORrdeW0v68oKs=",
+        "lastModified": 1795569002,
+        "narHash": "sha256-1ruX0SGzjtDVYl50xuFr5u5fJvmunEHR3Z9IeZG6GC4=",
         "owner": "LarsArtmann",
         "repo": "linter-autoconfigure-sdk",
-        "rev": "9599414723c4f4e438c7bf4efebf1ba096d54c9e",
+        "rev": "68b6acc6cd119a9dad0aa37c4e3c7fba7af12f2d",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "refs/tags/v0.8.1",
+        "ref": "v0.9.0",
         "repo": "linter-autoconfigure-sdk",
         "type": "github"
       }

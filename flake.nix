@@ -15,7 +15,7 @@
     };
 
     go-atomic-write = {
-      url = "github:LarsArtmann/go-atomic-write/v0.5.2";
+      url = "github:LarsArtmann/go-atomic-write/v0.7.0";
       flake = false;
     };
 
@@ -31,7 +31,7 @@
     };
 
     linter-autoconfigure-sdk = {
-      url = "github:LarsArtmann/linter-autoconfigure-sdk?ref=refs/tags/v0.8.1";
+      url = "github:LarsArtmann/linter-autoconfigure-sdk?ref=v0.9.0";
       flake = false;
     };
   };
