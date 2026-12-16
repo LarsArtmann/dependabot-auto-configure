@@ -78,16 +78,16 @@
     "go-finding": {
       "flake": false,
       "locked": {
-        "lastModified": 1793777677,
-        "narHash": "sha256-D4UKj0FnihdnGBLyMXKEuxcM+2Pt6Nk2gWKJi2KIk8A=",
+        "lastModified": 1795373463,
+        "narHash": "sha256-MBTRe9iaieoS/hlHiE5FeyZfrJ88ZUNPVZaJ8Nqvsak=",
         "owner": "LarsArtmann",
         "repo": "go-finding",
-        "rev": "49669e3675e2818919d32ae18075185f8ed4d012",
+        "rev": "5f568e058a15221ac198d378a1d907231451edf0",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "refs/tags/v1.15.1",
+        "ref": "refs/tags/v1.16.0",
         "repo": "go-finding",
         "type": "github"
       }
@@ -134,11 +134,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "type": "github"
       },
       "original": {
