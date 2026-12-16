@@ -58,7 +58,7 @@
         # fails the SDK's encoding/json/v2 requirement (go >= 1.27).
         goPkgAttr = "go_1_27";
         inherit version;
-        vendorHash = "sha256-0E/x6AEYgsxPFV9h0rShTsbCkx44SP2SGk5XNeoaBnE=";
+        vendorHash = "sha256-3VPbfhIDjdN3E8cel5KwcamD6u4exkYOFrnbc6+NunE=";
 
         # Nixpkgs 26.11 dropped x86_64-darwin, so `nix flake check
         # --all-systems` fails while evaluating it; ship only supported systems.
